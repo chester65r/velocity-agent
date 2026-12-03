@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Velocity Agent</string>
+    <string name="accessibility_desc">Assists with user-approved form filling inside browser tabs using locked Vault facts.</string>
+</resources>

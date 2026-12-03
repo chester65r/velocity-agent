@@ -1,0 +1,50 @@
+{
+  "hard_excluded_entities": [
+    "Datadog",
+    "Olayan",
+    "Koinz",
+    "Gartner",
+    "Aleph",
+    "Palo Alto",
+    "Palo Alto Networks",
+    "Rackspace",
+    "Alnafitha",
+    "Infobip",
+    "Trend Micro",
+    "HPE",
+    "Hewlett Packard Enterprise",
+    "Cisco"
+  ],
+  "prior_submissions_guard": [
+    {
+      "entity": "Alomar",
+      "status": "SUBMITTED_LOCKED",
+      "note": "Cross-channel duplicate risk"
+    },
+    {
+      "entity": "Nuclei",
+      "status": "SUBMITTED_LOCKED",
+      "note": "Do not resubmit"
+    },
+    {
+      "entity": "Fresha",
+      "status": "PENDING_PORTAL_VERIFY",
+      "note": "Verify in portal; do not resubmit"
+    },
+    {
+      "entity": "DHL",
+      "status": "SUBMITTED_LOCKED",
+      "note": "Guest submission completed"
+    },
+    {
+      "entity": "Taj HR",
+      "status": "SUBMITTED_LOCKED",
+      "note": "Submitted"
+    },
+    {
+      "entity": "GulfTalent",
+      "status": "PROFILE_UPDATE_NEEDED",
+      "note": "Update stored file before Easy Apply"
+    }
+  ]
+}

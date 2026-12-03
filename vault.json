@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "identity": {
+    "full_name_en": "Ahmed Hussein",
+    "full_name_ar": "احمد حسين احمد عبد الجواد",
+    "allowed_phone": "+966 53 380 8166",
+    "forbidden_phones": [
+      "+966 54 973 4522",
+      "+966 56 211 7104"
+    ],
+    "residence_city": "Jeddah",
+    "work_location_city": "Riyadh",
+    "country": "Saudi Arabia",
+    "sponsorship_status": "Transferable Iqama ONLY (No new visa)",
+    "availability": "Immediate"
+  },
+  "experience_metrics": {
+    "total_experience_label": "7+ years total experience (~8y 10m)",
+    "local_market_experience_label": "5 years 1 month",
+    "domain_experience_label": "~5 years",
+    "logistics_experience_label": "~1.5 years"
+  },
+  "banned_claims": [
+    "8+ years of B2B sales",
+    "2 years KAM in IT distribution",
+    "55+ branches",
+    "22% conversion",
+    "30% faster closing",
+    "18% over target in 90 days"
+  ],
+  "compensation_rules": {
+    "minimum_floor": null,
+    "expected_salary_rule": "Never exceed posted range; default to low end of posted range.",
+    "current_salary_formula": "expected_salary - 500"
+  },
+  "documents": {
+    "default_file": "General_Best.pdf",
+    "whitelisted_files": [
+      "General_Best.pdf"
+    ],
+    "forbidden_files": [
+      "Ahmed_Hussein_CV_final.pdf"
+    ]
+  }
+}

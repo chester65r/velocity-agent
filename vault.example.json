@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "identity": {
+    "full_name_en": "",
+    "full_name_ar": "",
+    "allowed_phone": "",
+    "residence_city": "",
+    "work_location_city": "",
+    "country": "Saudi Arabia",
+    "sponsorship_status": "",
+    "availability": ""
+  },
+  "experience_metrics": {},
+  "banned_claims": [],
+  "compensation_rules": {
+    "minimum_floor": null
+  },
+  "documents": {
+    "default_file": "",
+    "whitelisted_files": [],
+    "forbidden_files": []
+  }
+}

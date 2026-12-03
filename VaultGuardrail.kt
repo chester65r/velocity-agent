@@ -9,8 +9,8 @@ data class ValidationResult(
 )
 
 object VaultGuardrail {
-    const val LOCKED_NAME_EN = "Ahmed Hussein"
-    const val LOCKED_PHONE = "+966 53 380 8166"
+    const val LOCKED_NAME_EN = ""
+    const val LOCKED_PHONE = ""
     const val RESIDENCE_CITY = "Jeddah"
     const val WORK_CITY = "Riyadh"
     const val DEFAULT_FILE = "General_Best.pdf"
@@ -90,11 +90,6 @@ object VaultGuardrail {
         val missingOwnerFields = mutableListOf<String>()
         for ((key, value) in fields) {
             val lower = value.lowercase(Locale.ROOT)
-            if (lower.contains("54 973 4522") || lower.contains("56 211 7104") ||
-                lower.contains("hussain") || lower.contains("hussien")
-            ) {
-                return ValidationResult(false, "BLOCKED: Forbidden identity string in '$key'.")
-            }
             if (BANNED_PHRASES.any { lower.contains(it) }) {
                 return ValidationResult(false, "BLOCKED: Banned experience claim in '$key'.")
             }
